@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head><meta charset="utf-8"><title>認証コード表示</title></head>
+<body>
+<h1>認証コード</h1>
+<p>下のコードをノリに送ってください。</p>
+<p id="code" style="font-size:24px; font-weight:bold; word-break:break-all;">（コードが見つかりません）</p>
+<script>
+  var p = new URLSearchParams(location.search);
+  var c = p.get('code');
+  if (c) { document.getElementById('code').textContent = c; }
+</script>
+</body>
+</html>
