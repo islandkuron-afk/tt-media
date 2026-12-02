@@ -5,10 +5,13 @@
 <h1>認証コード</h1>
 <p>下のコードをノリに送ってください。</p>
 <p id="code" style="font-size:24px; font-weight:bold; word-break:break-all;">（コードが見つかりません）</p>
+<p>state: <span id="state">-</span></p>
 <script>
   var p = new URLSearchParams(location.search);
   var c = p.get('code');
   if (c) { document.getElementById('code').textContent = c; }
+  var s = p.get('state');
+  if (s) { document.getElementById('state').textContent = s; }
 </script>
 </body>
 </html>
